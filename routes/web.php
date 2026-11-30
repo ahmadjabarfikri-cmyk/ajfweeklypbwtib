@@ -1,6 +1,7 @@
 
 <?php
 
+use App\Http\Controllers\MahasiswaController;
 use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Route;
 
@@ -30,5 +31,8 @@ Route::get('/kontak', function () {
 });
 
 // Route Berita
-Route::get('/berita',[UserController::class,'tampilberita']);
-Route::get('/berita/{slug}',[UserController::class,'getberita']);
+Route::get('/berita', [UserController::class, 'tampilberita']);
+Route::get('/berita/{slug}', [UserController::class, 'getberita']);
+
+// Route Mahasiswa
+Route::get('/mahasiswa', [MahasiswaController::class, 'index'])->name('mahasiswa');

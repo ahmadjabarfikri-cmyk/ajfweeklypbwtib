@@ -38,6 +38,7 @@ class DatabaseSeeder extends Seeder
         //     'penulis' => 'abdul malik ahmad',
         //     'konten' => 'superman makan mie ayam pak yanto enak sekali',
         // ]);
+        
         berita::factory()->count(5)->create();
     }
 }
