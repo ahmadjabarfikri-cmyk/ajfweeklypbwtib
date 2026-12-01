@@ -6,7 +6,12 @@
         <h3>Data Mahasiswa</h3>  
     </div>
     <div class="border rounded overflow-hidden">
-    <button type="button" class="btn btn-success">Success</button>
+    <a href="/tambahmahasiswa" type="button" class="btn btn-success">tambah</a>
+    @if (session('success'))
+    <div class="alert theme-success" role="alert">
+    <p>{{ session('success') }}</p>
+    </div>
+    @endif
      <table class="table table-striped mb-0">
         <thead>
             <tr>
