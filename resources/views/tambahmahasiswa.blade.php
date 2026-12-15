@@ -5,11 +5,13 @@
     <div class="container text-center mt-4 mb-4">
         <h3>Tambah Data Mahasiswa</h3>  
     </div>
+    <div class="row justify-content-center"></div>
+    <div class="col-6"></div>
+    <div class="card mb-4" style="max-width: 720px"></div>
     <div class="card">
         <div class="card-body">
-            <div class="row justify-conten-center">
             <form method="POST" action="/insertmahasiswa" enctype="multipart/form-data">
-                @csrf
+              @csrf
   <div class="mb-3">
     <label for="exampleInputEmail1" class="form-label">nama</label>
     <input type="text" class="form-control" id="nama"

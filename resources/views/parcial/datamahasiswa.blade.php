@@ -36,13 +36,11 @@
             <td>{{ $data->nohp }}</td>
             <td>{{ $data->foto }}</td>
             <td>
-                <button type="button" class="btn btn-primary">
-                    Edit
-                </button>
+                <a href="/tampildata/{{ $data->id }}" type="button" class="btn btn-primary">
+                    Edit </a>
 
-                <button type="button" class="btn btn-danger">
-                    Hapus
-                </button>
+                <a href="/hapusdata/{{ $data->id }}" type="button" class="btn btn-danger" onclick="return confirm('yakin')">
+                    Hapus </a>
             </td>
         </tr>
     @empty
