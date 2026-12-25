@@ -11,7 +11,7 @@
     <div class="card">
         <div class="card-body">
             <form method="POST" action="/editdata/{{ $data->id }}" enctype="multipart/form-data">
-              @csrf
+    @csrf
   <div class="mb-3">
     <label for="exampleInputEmail1" class="form-label">nama</label>
     <input type="text" class="form-control" id="nama"
@@ -36,7 +36,7 @@
     </div>
     <div class="mb-3">
     <label for="foto" class="form-label">foto</label>
-    <input type="text" class="form-control" id="foto" name="foto" value="{{ $data->foto }}">
+    <input type="file" accept="image/*" class="form-control" id="foto" name="foto" value="{{ $data->foto }}">
   </div>
   <button type="submit" class="btn-solid theme-primary">Submit</button>
   <a href="/mahasiswa" type="submit" class="btn-solid theme-secondary">cancel</a>
